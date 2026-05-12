@@ -1,0 +1,464 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#000;
+    color:white;
+    font-family:'Inter', sans-serif;
+    overflow-x:hidden;
+}
+
+/* hero */
+
+.hero{
+    display:flex;
+    min-height:100vh;
+    padding-left:96px;
+    position:relative;
+}
+
+.hero-left{
+    width:360px;
+    padding-top:120px;
+    position:relative;
+    z-index:5;
+}
+
+.titulo{
+    font-size:110px;
+    line-height:0.9;
+    font-style:italic;
+    font-weight:800;
+}
+
+.titulo span{
+    display:block;
+    color:#D9FF00;
+}
+
+.titulo strong{
+    display:block;
+    font-size:96px;
+    color:transparent;
+    -webkit-text-stroke:2px white;
+}
+
+.hero-text{
+    margin-top:36px;
+    font-size:20px;
+    line-height:1.5;
+    max-width:320px;
+}
+
+.btn-principal{
+    margin-top:38px;
+    background:#D9FF00;
+    color:black;
+    border:none;
+    border-radius:14px;
+    padding:18px 34px;
+    font-size:20px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.hero-right{
+    position:absolute;
+    right:0;
+    top:0;
+    width:1035px;
+    height:632px;
+}
+
+.hero-right img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.hero-overlay{
+    position:absolute;
+    left:-120px;
+    top:0;
+    width:360px;
+    height:633px;
+    background:black;
+    filter:blur(70px);
+    z-index:2;
+}
+
+/* programas */
+
+.programas{
+    overflow:hidden;
+    padding:30px 0;
+}
+
+.programas-slide{
+    display:flex;
+    width:max-content;
+    animation:mover 25s linear infinite;
+}
+
+.programa{
+    margin-right:70px;
+    font-size:24px;
+    color:#D9FF00;
+    font-weight:700;
+}
+
+@keyframes mover{
+
+    from{
+        transform:translateX(0);
+    }
+
+    to{
+        transform:translateX(-50%);
+    }
+
+}
+
+/* gira */
+
+.gira{
+    padding:140px 96px;
+    background:
+    radial-gradient(
+        circle at center,
+        rgba(100,0,160,0.28),
+        rgba(0,0,0,0) 70%
+    );
+}
+
+.gira h2{
+    font-size:36px;
+    margin-bottom:70px;
+}
+
+.mapa{
+    position:relative;
+    width:1200px;
+    height:760px;
+}
+
+.linea{
+    position:absolute;
+    width:100%;
+    height:100%;
+}
+
+.stop{
+    position:absolute;
+}
+
+.punto{
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    background:white;
+    position:relative;
+    z-index:5;
+}
+
+.punto-activo{
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    background:#D9FF00;
+    position:relative;
+    z-index:5;
+}
+
+.glow{
+    position:absolute;
+    width:110px;
+    height:110px;
+    background:rgba(217,255,0,0.2);
+    border-radius:50%;
+    top:-40px;
+    left:-40px;
+    filter:blur(18px);
+}
+
+.info{
+    position:absolute;
+}
+
+.info span{
+    color:#9d9d9d;
+    font-size:14px;
+}
+
+.info h3{
+    font-size:20px;
+    margin:8px 0;
+    font-weight:500;
+}
+
+.info p,
+.info small{
+    font-size:14px;
+}
+
+.activo span,
+.activo h3{
+    color:#D9FF00;
+}
+
+.stop1{
+    left:99px;
+    top:90px;
+}
+
+.stop2{
+    left:383px;
+    top:285px;
+}
+
+.stop3{
+    left:748px;
+    top:328px;
+}
+
+.stop4{
+    left:933px;
+    top:465px;
+}
+
+.stop5{
+    left:1145px;
+    top:616px;
+}
+
+.texto1{
+    left:40px;
+    top:35px;
+    width:110px;
+}
+
+.texto2{
+    left:10px;
+    top:-140px;
+    width:170px;
+}
+
+.texto3{
+    left:45px;
+    top:-5px;
+    width:150px;
+}
+
+.texto4{
+    left:-120px;
+    top:0;
+    width:190px;
+}
+
+.texto5{
+    left:30px;
+    top:-10px;
+    width:160px;
+}
+
+.btn-secundario{
+    margin-top:40px;
+    padding:18px 28px;
+    border-radius:14px;
+    background:none;
+    border:1px solid #D9FF00;
+    color:white;
+    cursor:pointer;
+}
+
+/* escenarios */
+
+.escenarios{
+    padding:120px 96px;
+}
+
+.escenarios h2{
+    font-size:36px;
+    margin-bottom:60px;
+}
+
+.ciudades-top{
+    display:flex;
+    align-items:center;
+    gap:42px;
+    margin-bottom:35px;
+    font-size:20px;
+}
+
+.activo-tab{
+    color:#D9FF00;
+    position:relative;
+}
+
+.linea-tab{
+    width:130px;
+    height:2px;
+    background:#D9FF00;
+    margin-top:8px;
+}
+
+.flecha{
+    background:none;
+    border:none;
+    color:white;
+    font-size:24px;
+    cursor:pointer;
+}
+
+.escenarios-flex{
+    display:flex;
+    gap:83px;
+}
+
+.card{
+    width:610px;
+    background:#151515;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.card-img{
+    position:relative;
+}
+
+.card-img img{
+    width:100%;
+    height:251px;
+    object-fit:cover;
+}
+
+.card-overlay{
+    position:absolute;
+    left:32px;
+    top:22px;
+}
+
+.card-overlay span{
+    font-size:20px;
+}
+
+.card-overlay h3{
+    margin-top:18px;
+    font-size:24px;
+}
+
+.ubicacion{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:16px;
+}
+
+.ubicacion img{
+    width:24px;
+}
+
+.card-datos{
+    display:flex;
+    justify-content:space-between;
+    padding:34px 20px 0 20px;
+}
+
+.dato{
+    display:flex;
+    gap:14px;
+}
+
+.dato img{
+    width:30px;
+    height:30px;
+}
+
+.dato small{
+    font-size:14px;
+    color:#9d9d9d;
+}
+
+.dato p{
+    margin-top:4px;
+    font-size:16px;
+}
+
+.boton-card{
+    width:570px;
+    height:43px;
+    margin:32px 20px 20px 20px;
+    border-radius:15px;
+    font-size:15px;
+}
+
+.horarios{
+    width:554px;
+    height:617px;
+    border-radius:30px;
+    background:#151515;
+}
+
+/* redes */
+
+.redes{
+    padding:120px 96px;
+    display:flex;
+    gap:50px;
+}
+
+.redes-texto{
+    width:360px;
+}
+
+.redes-texto h2{
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+.redes-texto p{
+    font-size:20px;
+    line-height:1.5;
+}
+
+.galeria{
+    display:flex;
+    gap:28px;
+    align-items:flex-start;
+}
+
+.galeria img:nth-child(1){
+    width:292px;
+    height:358px;
+    object-fit:cover;
+}
+
+.galeria img:nth-child(2){
+    width:250px;
+    height:340px;
+    object-fit:cover;
+    margin-top:14px;
+}
+
+.galeria img:nth-child(3){
+    width:250px;
+    height:340px;
+    object-fit:cover;
+    margin-top:14px;
+}
+
+/* footer */
+
+footer{
+    padding:60px 96px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+footer img{
+    width:140px;
+}
